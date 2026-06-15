@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0d1117, #161b22);
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.card {
+    width: 400px;
+    background: #161b22;
+    border: 2px solid #00ffff;
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.avatar {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #00ffff;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+.tag {
+    color: #00ffff;
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.stats div {
+    flex: 1;
+    background: #21262d;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.stats h2 {
+    color: #00ffff;
+    margin-bottom: 5px;
+}
+
+.stats p {
+    color: #c9d1d9;
+    font-size: 0.9rem;
+}
+
+.divider {
+    height: 2px;
+    background: #00ffff;
+    margin: 20px 0;
+    opacity: 0.5;
+}
+
+.achievements {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.achievements h2 {
+    color: white;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.achievements ul {
+    list-style: none;
+}
+
+.achievements li {
+    color: #c9d1d9;
+    background: #21262d;
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.game {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+button {
+    background: #00ffff;
+    color: #000;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+@media (max-width: 480px) {
+    .card {
+        width: 100%;
+    }
+
+    .stats {
+        flex-direction: column;
+    }
+}
